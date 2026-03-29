@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "deathswap",
+	"version": "${version}",
+	"name": "Just DeathSwap",
+	"description": "This mods let you play DeathSwap with youre friends!",
+	"authors": [
+		"Tom"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/deathswap/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tom.deathswap.JustDeathSwap"
+		],
+		"fabric-datagen": [
+			"net.tom.deathswap.JustDeathSwapDataGenerator"
+		],
+		"client": [
+			"net.tom.deathswap.JustDeathSwapClient"
+		]
+	},
+	"mixins": [
+		"deathswap.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
